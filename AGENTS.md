@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep shared navigation and footer in the root PortfolioShell; named portfolio sections have dedicated routes and reusable sections on the home page for consistent content.
+- Store verified contribution evidence as static records with verification dates; do not fetch or seed content on page load, so the public portfolio remains reliable without a backend.
+- Keep the blank career objective as an unsaved local component draft; do not imply that editing changes the published portfolio.

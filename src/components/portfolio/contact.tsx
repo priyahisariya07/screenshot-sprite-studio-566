@@ -1,0 +1,7 @@
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+import { profile } from "@/data/portfolio";
+import { Button } from "@/components/ui/button";
+
+export function ContactSection() {
+  return <section className="contact-band" id="contact"><div className="site-width"><div className="grid items-center gap-10 lg:grid-cols-2"><div><p className="eyebrow">06 / Let's connect</p><h2 className="section-heading">Good conversations.<br /><span className="gradient-text">New possibilities.</span></h2><p className="section-description mt-4">Open to learning, exchanging ideas and connecting with<br className="hidden md:block" /> people who love building things.</p></div><div className="space-y-3">{[{ label: "Email", value: profile.email, href: `mailto:${profile.email}`, icon: Mail }, { label: "GitHub", value: "@priyahisariya07", href: profile.github, icon: Github }, { label: "LinkedIn", value: "Priya Hisariya", href: profile.linkedin, icon: Linkedin }].map((item) => <Button key={item.label} asChild variant="outline" className="h-auto w-full justify-between gap-4 px-5 py-4"><a href={item.href} target={item.label === "Email" ? undefined : "_blank"} rel="noopener noreferrer"><span className="flex min-w-0 items-center gap-4"><item.icon className="size-5 text-primary" /><span className="min-w-0 text-left"><span className="block text-[10px] text-muted-foreground">{item.label}</span><span className="mt-1 block break-all whitespace-normal text-xs">{item.value}</span></span></span><ArrowUpRight /></a></Button>)}</div></div></div></section>;
+}
