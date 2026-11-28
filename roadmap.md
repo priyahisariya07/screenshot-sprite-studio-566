@@ -1,4 +1,5 @@
 # Portfolio delivery
+- [x] Separate education details into their own section, keeping achievements and certificates below; verified on home and education pages at desktop/mobile sizes.
 - [x] Consolidate all ten PRs into one numbered table with task assignments and expandable verified details; verified on home and contributions pages, including mobile scrolling.
 - [x] Build all six portfolio sections with verified personal details.
 - [x] Verify and document ten S&AI pull requests.
