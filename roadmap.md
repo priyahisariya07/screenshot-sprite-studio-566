@@ -1,4 +1,5 @@
 # Portfolio delivery
+- [x] Consolidate all ten PRs into one numbered table with task assignments and expandable verified details; verified on home and contributions pages, including mobile scrolling.
 - [x] Build all six portfolio sections with verified personal details.
 - [x] Verify and document ten S&AI pull requests.
 - [x] Inspect project references and document two genuine Python contribution deliverables.
