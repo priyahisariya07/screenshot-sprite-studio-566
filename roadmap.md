@@ -6,4 +6,4 @@
 - [x] Include original certificates with verified previews and tested PDF downloads.
 - [x] Verify desktop/mobile navigation and website tests.
 - [x] Prepare deployment instructions and missing-evidence checklist.
-- [ ] Publish and verify the public URL.
+- [x] Publish and verify https://screenshot-sprite-studio-566.lovable.app without login, including all ten contributions and both certificate downloads.

@@ -44,6 +44,8 @@ The original files are accessible from the View Certificate and Download buttons
 - A maximum 10/10 evaluation result cannot be guaranteed while the project evidence remains unresolved.
 
 ## Deployment
+Verified public URL: https://screenshot-sprite-studio-566.lovable.app — tested without login on November 28, 2026; ten contributions and both original certificate downloads passed, with no observed page errors.
+
 This project retains its configured TanStack Start framework. The supported deployment path from this workspace is Lovable Publish; the public site must be tested signed out before deployment is called complete. Publishing code is separate from saving it.
 
 For a separate Vercel deployment, export/sync this repository to GitHub, import it into Vercel and configure the TanStack Start-compatible deployment adapter for that host. Do not upload just the source files or assume GitHub Pages can serve this full-stack build unchanged. A GitHub Pages deployment requires an explicit static prerender/export conversion and base-path configuration. Neither external deployment has been configured or claimed here.
